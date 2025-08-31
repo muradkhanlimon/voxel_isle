@@ -1,0 +1,113 @@
+# depslib dependency file v1.0
+1756567544 source:d:\00_voxel_isle\voxel_isle\main.cpp
+	"../src/Game.h"
+
+1426325640 d:\00_voxel_isle\lib\include\gl\freeglut.h
+	"freeglut_std.h"
+	"freeglut_ext.h"
+
+1437533142 d:\00_voxel_isle\lib\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1426325640 d:\00_voxel_isle\lib\include\gl\freeglut_ext.h
+	<stdarg.h>
+
+1756572512 source:d:\00_voxel_isle\src\inputmanager.cpp
+	"InputManager.h"
+	<GL/freeglut.h>
+	<algorithm>
+
+1756572503 d:\00_voxel_isle\src\inputmanager.h
+	<vector>
+	"IInputListener.h"
+
+1756583677 d:\00_voxel_isle\src\game.h
+	<vector>
+	"Player.h"
+	"Camera.h"
+	"World.h"
+	"InputManager.h"
+
+1756581825 d:\00_voxel_isle\src\player.h
+	"Vector3.h"
+	"AABB.h"
+	"World.h"
+	"InputManager.h"
+	"VoxelModel.h"
+	"IInputListener.h"
+
+1756569540 d:\00_voxel_isle\src\vector3.h
+	<cmath>
+
+1756567564 d:\00_voxel_isle\src\aabb.h
+	"Vector3.h"
+
+1756581355 d:\00_voxel_isle\src\world.h
+	<vector>
+	<map>
+	<string>
+	"GameObject.h"
+	"VoxelModel.h"
+
+1756572528 d:\00_voxel_isle\src\camera.h
+	"Vector3.h"
+	<vector>
+	"AABB.h"
+	"IInputListener.h"
+
+1756582043 source:d:\00_voxel_isle\src\player.cpp
+	"Player.h"
+	<GL/freeglut.h>
+	<cmath>
+
+1756581363 source:d:\00_voxel_isle\src\world.cpp
+	"World.h"
+	<GL/freeglut.h>
+	<cstdlib>
+
+1756572865 source:d:\00_voxel_isle\src\camera.cpp
+	"Camera.h"
+	<GL/freeglut.h>
+	<algorithm>
+	<cfloat>
+
+1756581968 source:d:\00_voxel_isle\src\game.cpp
+	"Game.h"
+	<GL/freeglut.h>
+	<string>
+	<vector>
+	<iostream>
+	<cmath>
+	<cstddef>
+
+1756581808 d:\00_voxel_isle\src\gameobject.h
+	"VoxelModel.h"
+	"Vector3.h"
+
+1756573477 d:\00_voxel_isle\src\voxelmodel.h
+	<vector>
+	"Voxel.h"
+	"AABB.h"
+
+1756569528 d:\00_voxel_isle\src\voxel.h
+	"Vector3.h"
+
+1756581816 source:d:\00_voxel_isle\src\gameobject.cpp
+	"GameObject.h"
+	<GL/freeglut.h>
+
+1756573487 source:d:\00_voxel_isle\src\voxelmodel.cpp
+	"VoxelModel.h"
+	<GL/freeglut.h>
+	<cfloat>
+
+1756572490 d:\00_voxel_isle\src\iinputlistener.h
+
